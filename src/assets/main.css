@@ -1,0 +1,63 @@
+@import "tailwindcss";
+
+@theme {
+  --color-warm-cream: #f9f5f0;
+  --color-pure-black: #000000;
+  --color-bright-orange: #FFB700;
+  /* Golden Yellow */
+  --color-soft-blue: #007aff;
+  --color-dark-gray: #333333;
+
+  --font-sans: 'Space Grotesk', sans-serif;
+  --font-body: 'Inter', sans-serif;
+
+  --spacing-128: 32rem;
+  --spacing-144: 36rem;
+}
+
+:root {
+  --bg-color: var(--color-warm-cream);
+  --text-color: var(--color-pure-black);
+  --accent-primary: var(--color-bright-orange);
+  --accent-secondary: var(--color-soft-blue);
+}
+
+body {
+  background-color: var(--bg-color);
+  color: var(--text-color);
+  font-family: var(--font-body);
+  overflow-x: hidden;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: var(--font-sans);
+  font-weight: 700;
+  letter-spacing: -0.02em;
+}
+
+.doodle-border {
+  border: 2px solid black;
+  border-radius: 255px 15px 225px 15px / 15px 225px 15px 255px;
+}
+
+.doodle-box {
+  background: white;
+  border: 2px solid black;
+  box-shadow: 4px 4px 0px 0px rgba(0, 0, 0, 1);
+  transition: all 0.2s ease;
+}
+
+.doodle-box:hover {
+  transform: translate(-2px, -2px);
+  box-shadow: 6px 6px 0px 0px rgba(0, 0, 0, 1);
+}
+
+.text-massive {
+  font-size: clamp(3rem, 10vw, 8rem);
+  line-height: 0.9;
+}
